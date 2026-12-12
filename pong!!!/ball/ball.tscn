@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://nxahxnvhmnea"]
+
+[ext_resource type="Script" uid="uid://cg4gf50jvebtj" path="res://ball/character_body_2d.gd" id="1_lo3k7"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hg1cd"]
+radius = 21.0
+
+[node name="ball" type="CharacterBody2D" unique_id=1923050038]
+script = ExtResource("1_lo3k7")
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=1951976279]
+modulate = Color(0.012617188, 0.012617188, 0.012617188, 1)
+position = Vector2(23.460348, -30.539959)
+scale = Vector2(0.079303674, 0.07992202)
+polygon = PackedVector2Array(0, -256, 66, -247, 127, -222, 183, -181, 220, -132, 248, -66, 259, 5, 248, 71, 222, 129, 184, 181, 129, 224, 68, 248, -2, 257, -66, 247, -130, 224, -183, 181, -223, 128, -248, 70, -258, 1, -247, -68, -222, -128, -182, -181, -131, -222, -66, -246)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1612436633]
+position = Vector2(24, -31)
+shape = SubResource("CircleShape2D_hg1cd")

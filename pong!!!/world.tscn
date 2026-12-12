@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://y56hsx77ince"]
+
+[ext_resource type="PackedScene" uid="uid://jpi54cr7icwk" path="res://playerPaddle/player_paddle.tscn" id="1_f3sb7"]
+[ext_resource type="PackedScene" uid="uid://nxahxnvhmnea" path="res://ball/ball.tscn" id="2_fj7yv"]
+[ext_resource type="PackedScene" uid="uid://b7nw0wa4ekmuc" path="res://enemypaddle/enemy_paddle.tscn" id="3_tlwt5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hg1cd"]
+size = Vector2(1151.5, 62)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l8u8x"]
+size = Vector2(61, 781)
+
+[node name="world" type="Node2D" unique_id=1597843473]
+
+[node name="playerPaddle" parent="." unique_id=885544778 instance=ExtResource("1_f3sb7")]
+position = Vector2(47, 335)
+
+[node name="ball" parent="." unique_id=1923050038 instance=ExtResource("2_fj7yv")]
+position = Vector2(545, 353)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=2019774907]
+position = Vector2(143, 45)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1597949718]
+position = Vector2(434.25, -79)
+shape = SubResource("RectangleShape2D_hg1cd")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=1927311223]
+position = Vector2(435, 629)
+shape = SubResource("RectangleShape2D_hg1cd")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D" unique_id=1280994673]
+position = Vector2(-174.5, 276.5)
+shape = SubResource("RectangleShape2D_l8u8x")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="StaticBody2D" unique_id=336758568]
+position = Vector2(1044, 278)
+shape = SubResource("RectangleShape2D_l8u8x")
+
+[node name="enemyPaddle" parent="." unique_id=1487661381 instance=ExtResource("3_tlwt5")]
+position = Vector2(1114, 319)
